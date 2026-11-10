@@ -1,0 +1,200 @@
+{
+  "candidate_id": "CAND-003",
+  "requisition_id": "REQ-2026-001",
+  "criteria_version": 1,
+  "engine_version": "pilot-0.1",
+  "base_score": 68.88,
+  "overall_score": 58.55,
+  "band": "low",
+  "mandatory_status": "failed_hard",
+  "mandatory_findings": [
+    {
+      "rule_id": "mr_sap_5y",
+      "description": "Tối thiểu 5 năm kinh nghiệm SAP",
+      "status": "not_met",
+      "outcome": "failed_penalty",
+      "failure_action": "score_penalty",
+      "note": "sap_years = 4.9 (yêu cầu >= 5)",
+      "effect": "điểm × (1 − 15%)"
+    },
+    {
+      "rule_id": "mr_s4hana",
+      "description": "Có kinh nghiệm SAP S/4HANA",
+      "status": "not_met",
+      "outcome": "failed_hard",
+      "failure_action": "hard_reject",
+      "note": "Toàn bộ kinh nghiệm SAP ghi là ECC; không nhắc đến S/4HANA.",
+      "effect": "điểm bị chặn trần 59"
+    },
+    {
+      "rule_id": "mr_english",
+      "description": "Tiếng Anh B2 trở lên",
+      "status": "met",
+      "outcome": "passed",
+      "failure_action": "warning_only",
+      "note": "TOEIC 850."
+    }
+  ],
+  "confidence_score": 94,
+  "confidence_level": "high",
+  "confidence_components": {
+    "field_completeness": 0.857,
+    "parse_quality": 0.93,
+    "evidence_directness": 1.0,
+    "source_consistency": 1.0
+  },
+  "confidence_reasons": [],
+  "evidence_coverage_pct": 100.0,
+  "breakdown": [
+    {
+      "criterion_id": "crit_experience",
+      "name": "Kinh nghiệm liên quan",
+      "weight_pct": 30,
+      "match_state": "partially_matched",
+      "provenance": "cv_explicit",
+      "raw_score": 79.6,
+      "weighted_contribution": 23.88,
+      "assessment": "Gần 5 năm SAP PM, chưa đủ ngưỡng 5 năm SAP; thêm 3 năm IBM Maximo là asset management nhưng không phải SAP.",
+      "evidence": [
+        {
+          "quote": "nearly 5 years SAP PM on ECC, plus 3 years IBM Maximo before moving to SAP",
+          "location_hint": "Professional Summary",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": [
+        "partial = 40 + 40×ratio (tỉ lệ đạt ngưỡng năm = 0.99)"
+      ]
+    },
+    {
+      "criterion_id": "crit_technical",
+      "name": "Kỹ năng kỹ thuật",
+      "weight_pct": 30,
+      "match_state": "partially_matched",
+      "provenance": "cv_explicit",
+      "raw_score": 60.0,
+      "weighted_contribution": 18.0,
+      "assessment": "Có SAP PM và full-cycle rollout; chỉ làm trên ECC, không có S/4HANA; không thấy data migration.",
+      "evidence": [
+        {
+          "quote": "Full-cycle rollout of SAP PM to 2 new refinery units, 2023.",
+          "location_hint": "Work Experience, vị trí 1",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        },
+        {
+          "quote": "SAP ECC PM support and enhancement for offshore and refinery assets.",
+          "location_hint": "Work Experience, vị trí 1",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": [
+        "partial = 40 + 40×ratio (2/4 kỹ năng yêu cầu)"
+      ]
+    },
+    {
+      "criterion_id": "crit_industry",
+      "name": "Kinh nghiệm ngành",
+      "weight_pct": 15,
+      "match_state": "partially_matched",
+      "provenance": "cv_explicit",
+      "raw_score": 60.0,
+      "weighted_contribution": 9.0,
+      "assessment": "Dầu khí là ngành thâm dụng tài sản, gần với utilities nhưng không nằm trong danh sách ngành của JD.",
+      "evidence": [
+        {
+          "quote": "SAP ECC PM support and enhancement for offshore and refinery assets.",
+          "location_hint": "Work Experience, vị trí 1",
+          "provenance": "cv_explicit",
+          "confidence": "medium"
+        }
+      ],
+      "notes": [
+        "partial = 40 + 40×ratio (mức partial mặc định)"
+      ]
+    },
+    {
+      "criterion_id": "crit_certification",
+      "name": "Chứng chỉ",
+      "weight_pct": 10,
+      "match_state": "unknown",
+      "provenance": "missing",
+      "raw_score": 50.0,
+      "weighted_contribution": 5.0,
+      "assessment": "CV không có mục chứng chỉ.",
+      "evidence": [],
+      "notes": [
+        "unknown → neutral_partial = 50"
+      ]
+    },
+    {
+      "criterion_id": "crit_education",
+      "name": "Học vấn",
+      "weight_pct": 5,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 5.0,
+      "assessment": "Kỹ sư cơ khí.",
+      "evidence": [
+        {
+          "quote": "Kỹ sư Cơ khí - Đại học Bách khoa Hà Nội",
+          "location_hint": "Education",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "criterion_id": "crit_language",
+      "name": "Ngoại ngữ",
+      "weight_pct": 5,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 5.0,
+      "assessment": "TOEIC 850, quy đổi tương đương B2 trở lên.",
+      "evidence": [
+        {
+          "quote": "English: TOEIC 850",
+          "location_hint": "Languages",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "criterion_id": "crit_location",
+      "name": "Địa điểm",
+      "weight_pct": 5,
+      "match_state": "partially_matched",
+      "provenance": "cv_explicit",
+      "raw_score": 60.0,
+      "weighted_contribution": 3.0,
+      "assessment": "Đang ở Hà Nội nhưng ghi rõ sẵn sàng chuyển vào TP.HCM.",
+      "evidence": [
+        {
+          "quote": "Địa điểm: Ha Noi, Vietnam",
+          "location_hint": "Header",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        },
+        {
+          "quote": "Open to relocate to Ho Chi Minh City.",
+          "location_hint": "Professional Summary",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": [
+        "partial = 40 + 40×ratio (mức partial mặc định)"
+      ]
+    }
+  ],
+  "is_stale": false,
+  "override": null
+}

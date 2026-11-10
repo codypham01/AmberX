@@ -1,0 +1,194 @@
+{
+  "candidate_id": "CAND-005",
+  "requisition_id": "REQ-2026-001",
+  "criteria_version": 1,
+  "engine_version": "pilot-0.1",
+  "base_score": 79.28,
+  "overall_score": 67.39,
+  "band": "moderate",
+  "mandatory_status": "failed_penalty",
+  "mandatory_findings": [
+    {
+      "rule_id": "mr_sap_5y",
+      "description": "Tối thiểu 5 năm kinh nghiệm SAP",
+      "status": "not_met",
+      "outcome": "failed_penalty",
+      "failure_action": "score_penalty",
+      "note": "sap_years = 4.4 (yêu cầu >= 5)",
+      "effect": "điểm × (1 − 15%)"
+    },
+    {
+      "rule_id": "mr_s4hana",
+      "description": "Có kinh nghiệm SAP S/4HANA",
+      "status": "met",
+      "outcome": "passed",
+      "failure_action": "hard_reject",
+      "note": "Dự án S/4HANA EAM full-cycle."
+    },
+    {
+      "rule_id": "mr_english",
+      "description": "Tiếng Anh B2 trở lên",
+      "status": "met",
+      "outcome": "passed",
+      "failure_action": "warning_only",
+      "note": "C1."
+    }
+  ],
+  "confidence_score": 99,
+  "confidence_level": "high",
+  "confidence_components": {
+    "field_completeness": 1.0,
+    "parse_quality": 0.95,
+    "evidence_directness": 1.0,
+    "source_consistency": 1.0
+  },
+  "confidence_reasons": [],
+  "evidence_coverage_pct": 100.0,
+  "breakdown": [
+    {
+      "criterion_id": "crit_experience",
+      "name": "Kinh nghiệm liên quan",
+      "weight_pct": 30,
+      "match_state": "partially_matched",
+      "provenance": "cv_explicit",
+      "raw_score": 77.6,
+      "weighted_contribution": 23.28,
+      "assessment": "4,5 năm SAP, dưới ngưỡng 5 năm; 3 năm S/4HANA EAM, đạt ngưỡng EAM.",
+      "evidence": [
+        {
+          "quote": "SAP EAM consultant with 4.5 years of SAP experience, 3 years focused on SAP S/4HANA EAM for power utilities.",
+          "location_hint": "Professional Summary",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": [
+        "partial = 40 + 40×ratio (tỉ lệ đạt ngưỡng năm = 0.94)"
+      ]
+    },
+    {
+      "criterion_id": "crit_technical",
+      "name": "Kỹ năng kỹ thuật",
+      "weight_pct": 30,
+      "match_state": "partially_matched",
+      "provenance": "cv_explicit",
+      "raw_score": 70.0,
+      "weighted_contribution": 21.0,
+      "assessment": "Có EAM, S/4HANA và full-cycle; không thấy data migration.",
+      "evidence": [
+        {
+          "quote": "Implemented SAP S/4HANA EAM for a wind and solar power portfolio",
+          "location_hint": "Work Experience, vị trí 1",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        },
+        {
+          "quote": "Full-cycle project from blueprint to go-live, 2023-2024.",
+          "location_hint": "Work Experience, vị trí 1",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": [
+        "partial = 40 + 40×ratio (3/4 kỹ năng yêu cầu)"
+      ]
+    },
+    {
+      "criterion_id": "crit_industry",
+      "name": "Kinh nghiệm ngành",
+      "weight_pct": 15,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 15.0,
+      "assessment": "Năng lượng tái tạo (gió, mặt trời), thuộc nhóm utilities.",
+      "evidence": [
+        {
+          "quote": "Implemented SAP S/4HANA EAM for a wind and solar power portfolio",
+          "location_hint": "Work Experience, vị trí 1",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "criterion_id": "crit_certification",
+      "name": "Chứng chỉ",
+      "weight_pct": 10,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 10.0,
+      "assessment": "Có đúng chứng chỉ S/4HANA Asset Management.",
+      "evidence": [
+        {
+          "quote": "SAP Certified Application Associate - SAP S/4HANA Asset Management (2024)",
+          "location_hint": "Certifications",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "criterion_id": "crit_education",
+      "name": "Học vấn",
+      "weight_pct": 5,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 5.0,
+      "assessment": "Cử nhân kỹ thuật điện.",
+      "evidence": [
+        {
+          "quote": "Bachelor of Electrical Engineering",
+          "location_hint": "Education",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "criterion_id": "crit_language",
+      "name": "Ngoại ngữ",
+      "weight_pct": 5,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 5.0,
+      "assessment": "C1, vượt B2.",
+      "evidence": [
+        {
+          "quote": "English: C1 (Cambridge CAE)",
+          "location_hint": "Languages",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "criterion_id": "crit_location",
+      "name": "Địa điểm",
+      "weight_pct": 5,
+      "match_state": "not_matched",
+      "provenance": "cv_explicit",
+      "raw_score": 0.0,
+      "weighted_contribution": 0.0,
+      "assessment": "Ở Đà Nẵng, ghi rõ chưa có kế hoạch chuyển vào TP.HCM; JD yêu cầu hybrid 3 ngày/tuần tại văn phòng.",
+      "evidence": [
+        {
+          "quote": "Hiện ở Đà Nẵng, chưa có kế hoạch chuyển vào TP.HCM; có thể làm remote.",
+          "location_hint": "Ghi chú",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "is_stale": false,
+  "override": null
+}

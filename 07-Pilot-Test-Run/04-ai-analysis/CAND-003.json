@@ -1,0 +1,59 @@
+{
+  "candidate_id": "CAND-003",
+  "criterion_assessments": [
+    {"criterion_id": "crit_experience", "match_state": "partially_matched",
+     "assessment": "Gần 5 năm SAP PM, chưa đủ ngưỡng 5 năm SAP; thêm 3 năm IBM Maximo là asset management nhưng không phải SAP.",
+     "evidence": [{"quote": "nearly 5 years SAP PM on ECC, plus 3 years IBM Maximo before moving to SAP", "location_hint": "Professional Summary", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_technical", "match_state": "partially_matched",
+     "assessment": "Có SAP PM và full-cycle rollout; chỉ làm trên ECC, không có S/4HANA; không thấy data migration.",
+     "evidence": [
+       {"quote": "Full-cycle rollout of SAP PM to 2 new refinery units, 2023.", "location_hint": "Work Experience, vị trí 1", "provenance": "cv_explicit", "confidence": "high"},
+       {"quote": "SAP ECC PM support and enhancement for offshore and refinery assets.", "location_hint": "Work Experience, vị trí 1", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_industry", "match_state": "partially_matched",
+     "assessment": "Dầu khí là ngành thâm dụng tài sản, gần với utilities nhưng không nằm trong danh sách ngành của JD.",
+     "evidence": [{"quote": "SAP ECC PM support and enhancement for offshore and refinery assets.", "location_hint": "Work Experience, vị trí 1", "provenance": "cv_explicit", "confidence": "medium"}],
+     "provenance": "cv_explicit", "confidence": "medium"},
+    {"criterion_id": "crit_certification", "match_state": "unknown",
+     "assessment": "CV không có mục chứng chỉ.",
+     "evidence": [], "provenance": "missing", "confidence": "high"},
+    {"criterion_id": "crit_education", "match_state": "matched",
+     "assessment": "Kỹ sư cơ khí.",
+     "evidence": [{"quote": "Kỹ sư Cơ khí - Đại học Bách khoa Hà Nội", "location_hint": "Education", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_language", "match_state": "matched",
+     "assessment": "TOEIC 850, quy đổi tương đương B2 trở lên.",
+     "evidence": [{"quote": "English: TOEIC 850", "location_hint": "Languages", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_location", "match_state": "partially_matched",
+     "assessment": "Đang ở Hà Nội nhưng ghi rõ sẵn sàng chuyển vào TP.HCM.",
+     "evidence": [
+       {"quote": "Địa điểm: Ha Noi, Vietnam", "location_hint": "Header", "provenance": "cv_explicit", "confidence": "high"},
+       {"quote": "Open to relocate to Ho Chi Minh City.", "location_hint": "Professional Summary", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"}
+  ],
+  "mandatory_findings": [
+    {"rule_id": "mr_s4hana", "status": "not_met", "evidence_ref": "Work Experience", "note": "Toàn bộ kinh nghiệm SAP ghi là ECC; không nhắc đến S/4HANA."},
+    {"rule_id": "mr_english", "status": "met", "evidence_ref": "Languages", "note": "TOEIC 850."}
+  ],
+  "strengths": [
+    {"text": "Có full-cycle rollout SAP PM cho 2 đơn vị lọc dầu.", "evidence_ref": "Work Experience, vị trí 1", "provenance": "cv_explicit"},
+    {"text": "Có nền tảng asset management rộng (SAP PM và IBM Maximo).", "evidence_ref": "Professional Summary", "provenance": "cv_explicit"}
+  ],
+  "weaknesses": [
+    {"text": "Không có kinh nghiệm SAP S/4HANA, mà đây là yêu cầu bắt buộc.", "evidence_ref": "Work Experience", "provenance": "cv_explicit"},
+    {"text": "Kinh nghiệm SAP gần 5 năm, dưới ngưỡng tối thiểu 5 năm.", "evidence_ref": "Professional Summary", "provenance": "cv_explicit"}
+  ],
+  "missing_requirements": [
+    {"requirement": "SAP S/4HANA", "note": "Chỉ thấy ECC", "provenance": "cv_explicit"},
+    {"requirement": "Chứng chỉ SAP", "note": "Không nêu trong CV", "provenance": "missing"}
+  ],
+  "why_not_items": [
+    {"text": "CV chỉ ghi kinh nghiệm SAP ECC, không có S/4HANA (yêu cầu bắt buộc).", "type": "confirmed_concern", "evidence_ref": "Work Experience"},
+    {"text": "Cần xác nhận ứng viên có từng tiếp xúc S/4HANA ngoài các dự án đã liệt kê (đào tạo, sandbox) hay không.", "type": "validation_needed", "evidence_ref": null}
+  ],
+  "recommendation": "reject_suggested",
+  "recommendation_rationale": "Không đạt yêu cầu bắt buộc về S/4HANA; nếu yêu cầu này được nới lỏng thì phần còn lại của hồ sơ vẫn đáng cân nhắc.",
+  "model_confidence": "high"
+}

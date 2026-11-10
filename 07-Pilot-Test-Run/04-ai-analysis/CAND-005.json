@@ -1,0 +1,57 @@
+{
+  "candidate_id": "CAND-005",
+  "criterion_assessments": [
+    {"criterion_id": "crit_experience", "match_state": "partially_matched",
+     "assessment": "4,5 năm SAP, dưới ngưỡng 5 năm; 3 năm S/4HANA EAM, đạt ngưỡng EAM.",
+     "evidence": [{"quote": "SAP EAM consultant with 4.5 years of SAP experience, 3 years focused on SAP S/4HANA EAM for power utilities.", "location_hint": "Professional Summary", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_technical", "match_state": "partially_matched",
+     "assessment": "Có EAM, S/4HANA và full-cycle; không thấy data migration.",
+     "evidence": [
+       {"quote": "Implemented SAP S/4HANA EAM for a wind and solar power portfolio", "location_hint": "Work Experience, vị trí 1", "provenance": "cv_explicit", "confidence": "high"},
+       {"quote": "Full-cycle project from blueprint to go-live, 2023-2024.", "location_hint": "Work Experience, vị trí 1", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_industry", "match_state": "matched",
+     "assessment": "Năng lượng tái tạo (gió, mặt trời), thuộc nhóm utilities.",
+     "evidence": [{"quote": "Implemented SAP S/4HANA EAM for a wind and solar power portfolio", "location_hint": "Work Experience, vị trí 1", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_certification", "match_state": "matched",
+     "assessment": "Có đúng chứng chỉ S/4HANA Asset Management.",
+     "evidence": [{"quote": "SAP Certified Application Associate - SAP S/4HANA Asset Management (2024)", "location_hint": "Certifications", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_education", "match_state": "matched",
+     "assessment": "Cử nhân kỹ thuật điện.",
+     "evidence": [{"quote": "Bachelor of Electrical Engineering", "location_hint": "Education", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_language", "match_state": "matched",
+     "assessment": "C1, vượt B2.",
+     "evidence": [{"quote": "English: C1 (Cambridge CAE)", "location_hint": "Languages", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_location", "match_state": "not_matched",
+     "assessment": "Ở Đà Nẵng, ghi rõ chưa có kế hoạch chuyển vào TP.HCM; JD yêu cầu hybrid 3 ngày/tuần tại văn phòng.",
+     "evidence": [{"quote": "Hiện ở Đà Nẵng, chưa có kế hoạch chuyển vào TP.HCM; có thể làm remote.", "location_hint": "Ghi chú", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"}
+  ],
+  "mandatory_findings": [
+    {"rule_id": "mr_s4hana", "status": "met", "evidence_ref": "Work Experience, vị trí 1", "note": "Dự án S/4HANA EAM full-cycle."},
+    {"rule_id": "mr_english", "status": "met", "evidence_ref": "Languages", "note": "C1."}
+  ],
+  "strengths": [
+    {"text": "Có full-cycle S/4HANA EAM trong ngành năng lượng, rất sát bối cảnh JD.", "evidence_ref": "Work Experience, vị trí 1", "provenance": "cv_explicit"},
+    {"text": "Có chứng chỉ S/4HANA Asset Management và tiếng Anh C1.", "evidence_ref": "Certifications; Languages", "provenance": "cv_explicit"}
+  ],
+  "weaknesses": [
+    {"text": "Kinh nghiệm SAP 4,5 năm, dưới ngưỡng 5 năm.", "evidence_ref": "Professional Summary", "provenance": "cv_explicit"},
+    {"text": "Ở Đà Nẵng và chưa có kế hoạch chuyển vào TP.HCM.", "evidence_ref": "Ghi chú", "provenance": "cv_explicit"}
+  ],
+  "missing_requirements": [
+    {"requirement": "Data migration", "note": "Không nêu trong CV", "provenance": "missing"}
+  ],
+  "why_not_items": [
+    {"text": "Ứng viên ghi chưa có kế hoạch chuyển vào TP.HCM, trong khi JD yêu cầu lên văn phòng 3 ngày/tuần.", "type": "confirmed_concern", "evidence_ref": "Ghi chú"},
+    {"text": "Cần hỏi bên tuyển dụng xem vị trí có chấp nhận remote toàn phần không trước khi loại ứng viên.", "type": "validation_needed", "evidence_ref": null}
+  ],
+  "recommendation": "review",
+  "recommendation_rationale": "Chuyên môn rất sát JD nhưng thiếu 0,5 năm so với ngưỡng SAP và vướng địa điểm; đáng xem lại nếu có thể linh hoạt về remote.",
+  "model_confidence": "high"
+}

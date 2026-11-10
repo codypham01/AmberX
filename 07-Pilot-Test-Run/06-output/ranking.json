@@ -1,0 +1,47 @@
+[
+  {
+    "rank": 1,
+    "candidate_id": "CAND-001",
+    "overall_score": 100.0,
+    "band": "excellent",
+    "confidence_score": 99,
+    "evidence_coverage_pct": 100.0,
+    "mandatory_status": "passed"
+  },
+  {
+    "rank": 2,
+    "candidate_id": "CAND-002",
+    "overall_score": 79.0,
+    "band": "good",
+    "confidence_score": 89,
+    "evidence_coverage_pct": 83.3,
+    "mandatory_status": "warning"
+  },
+  {
+    "rank": 3,
+    "candidate_id": "CAND-005",
+    "overall_score": 67.39,
+    "band": "moderate",
+    "confidence_score": 99,
+    "evidence_coverage_pct": 100.0,
+    "mandatory_status": "failed_penalty"
+  },
+  {
+    "rank": 4,
+    "candidate_id": "CAND-004",
+    "overall_score": 65.0,
+    "band": "moderate",
+    "confidence_score": 63,
+    "evidence_coverage_pct": 100.0,
+    "mandatory_status": "warning"
+  },
+  {
+    "rank": 5,
+    "candidate_id": "CAND-003",
+    "overall_score": 58.55,
+    "band": "low",
+    "confidence_score": 94,
+    "evidence_coverage_pct": 100.0,
+    "mandatory_status": "failed_hard"
+  }
+]

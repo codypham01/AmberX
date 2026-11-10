@@ -1,0 +1,157 @@
+{
+  "candidate_id": "CAND-004",
+  "requisition_id": "REQ-2026-001",
+  "criteria_version": 1,
+  "engine_version": "pilot-0.1",
+  "base_score": 65.0,
+  "overall_score": 65.0,
+  "band": "moderate",
+  "mandatory_status": "warning",
+  "mandatory_findings": [
+    {
+      "rule_id": "mr_sap_5y",
+      "description": "Tối thiểu 5 năm kinh nghiệm SAP",
+      "status": "met",
+      "outcome": "passed",
+      "failure_action": "score_penalty",
+      "note": "sap_years = 8 (yêu cầu >= 5)"
+    },
+    {
+      "rule_id": "mr_s4hana",
+      "description": "Có kinh nghiệm SAP S/4HANA",
+      "status": "met",
+      "outcome": "passed",
+      "failure_action": "hard_reject",
+      "note": "Chỉ có một câu tự khai \"Da lam S/4HANA\", không có dự án cụ thể."
+    },
+    {
+      "rule_id": "mr_english",
+      "description": "Tiếng Anh B2 trở lên",
+      "status": "unknown",
+      "outcome": "warning",
+      "failure_action": "warning_only",
+      "note": "Không có thông tin."
+    }
+  ],
+  "confidence_score": 63,
+  "confidence_level": "medium",
+  "confidence_components": {
+    "field_completeness": 0.143,
+    "parse_quality": 0.55,
+    "evidence_directness": 1.0,
+    "source_consistency": 1.0
+  },
+  "confidence_reasons": [
+    "CV thiếu thông tin (6/7 tiêu chí không có dữ liệu)",
+    "chất lượng đọc/OCR thấp",
+    "thiếu mốc thời gian làm việc, số năm chỉ là tự khai"
+  ],
+  "evidence_coverage_pct": 100.0,
+  "breakdown": [
+    {
+      "criterion_id": "crit_experience",
+      "name": "Kinh nghiệm liên quan",
+      "weight_pct": 30,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 30.0,
+      "assessment": "CV tự khai 8 năm SAP EAM, nhưng không có mốc thời gian để đối chiếu.",
+      "evidence": [
+        {
+          "quote": "8 nam kinh nghiem SAP EAM. Da lam S/4HANA.",
+          "location_hint": "TOM TAT",
+          "provenance": "cv_explicit",
+          "confidence": "low"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "criterion_id": "crit_technical",
+      "name": "Kỹ năng kỹ thuật",
+      "weight_pct": 30,
+      "match_state": "unknown",
+      "provenance": "missing",
+      "raw_score": 50.0,
+      "weighted_contribution": 15.0,
+      "assessment": "Bằng chứng do AI đưa ra không tìm thấy trong CV; coi như chưa có thông tin.",
+      "evidence": [],
+      "notes": [
+        "unknown → neutral_partial = 50"
+      ]
+    },
+    {
+      "criterion_id": "crit_industry",
+      "name": "Kinh nghiệm ngành",
+      "weight_pct": 15,
+      "match_state": "unknown",
+      "provenance": "missing",
+      "raw_score": 50.0,
+      "weighted_contribution": 7.5,
+      "assessment": "CV không nêu ngành của khách hàng hay dự án.",
+      "evidence": [],
+      "notes": [
+        "unknown → neutral_partial = 50"
+      ]
+    },
+    {
+      "criterion_id": "crit_certification",
+      "name": "Chứng chỉ",
+      "weight_pct": 10,
+      "match_state": "unknown",
+      "provenance": "missing",
+      "raw_score": 50.0,
+      "weighted_contribution": 5.0,
+      "assessment": "Không có mục chứng chỉ.",
+      "evidence": [],
+      "notes": [
+        "unknown → neutral_partial = 50"
+      ]
+    },
+    {
+      "criterion_id": "crit_education",
+      "name": "Học vấn",
+      "weight_pct": 5,
+      "match_state": "unknown",
+      "provenance": "missing",
+      "raw_score": 50.0,
+      "weighted_contribution": 2.5,
+      "assessment": "Không có mục học vấn.",
+      "evidence": [],
+      "notes": [
+        "unknown → neutral_partial = 50"
+      ]
+    },
+    {
+      "criterion_id": "crit_language",
+      "name": "Ngoại ngữ",
+      "weight_pct": 5,
+      "match_state": "unknown",
+      "provenance": "missing",
+      "raw_score": 50.0,
+      "weighted_contribution": 2.5,
+      "assessment": "Không có thông tin ngoại ngữ.",
+      "evidence": [],
+      "notes": [
+        "unknown → neutral_partial = 50"
+      ]
+    },
+    {
+      "criterion_id": "crit_location",
+      "name": "Địa điểm",
+      "weight_pct": 5,
+      "match_state": "unknown",
+      "provenance": "missing",
+      "raw_score": 50.0,
+      "weighted_contribution": 2.5,
+      "assessment": "Không có địa điểm.",
+      "evidence": [],
+      "notes": [
+        "unknown → neutral_partial = 50"
+      ]
+    }
+  ],
+  "is_stale": false,
+  "override": null
+}

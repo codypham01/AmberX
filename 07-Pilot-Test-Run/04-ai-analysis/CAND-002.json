@@ -1,0 +1,55 @@
+{
+  "candidate_id": "CAND-002",
+  "criterion_assessments": [
+    {"criterion_id": "crit_experience", "match_state": "matched",
+     "assessment": "6 năm SAP, 4 năm SAP PM; đạt cả hai ngưỡng.",
+     "evidence": [{"quote": "6 năm kinh nghiệm SAP, trong đó 2 năm SAP MM và 4 năm SAP PM", "location_hint": "Tóm tắt", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_technical", "match_state": "partially_matched",
+     "assessment": "Có SAP PM và S/4HANA (dự án nâng cấp); không thấy full-cycle implementation hay data migration.",
+     "evidence": [{"quote": "Tham gia dự án nâng cấp SAP S/4HANA cho mảng bảo trì nhà máy, phụ trách preventive maintenance và maintenance plan.", "location_hint": "Kinh nghiệm, vị trí 1", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "medium"},
+    {"criterion_id": "crit_industry", "match_state": "matched",
+     "assessment": "Bảo trì cho nhà máy sản xuất đồ uống, thuộc nhóm manufacturing.",
+     "evidence": [{"quote": "Hỗ trợ người dùng tại 3 nhà máy sản xuất đồ uống.", "location_hint": "Kinh nghiệm, vị trí 1", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_certification", "match_state": "unknown",
+     "assessment": "CV không có mục chứng chỉ.",
+     "evidence": [], "provenance": "missing", "confidence": "high"},
+    {"criterion_id": "crit_education", "match_state": "partially_matched",
+     "assessment": "Có bằng cử nhân nhưng ngành Hệ thống Thông tin Quản lý, không thuộc khối kỹ thuật.",
+     "evidence": [{"quote": "Cử nhân Hệ thống Thông tin Quản lý", "location_hint": "Học vấn", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_language", "match_state": "partially_matched",
+     "assessment": "Suy ra từ việc làm việc bằng tiếng Anh hằng ngày; CV không ghi cấp độ.",
+     "evidence": [{"quote": "Viết tài liệu và làm việc với đối tác nước ngoài bằng tiếng Anh hằng ngày.", "location_hint": "Kỹ năng khác", "provenance": "ai_inferred", "confidence": "medium"}],
+     "provenance": "ai_inferred", "confidence": "medium"},
+    {"criterion_id": "crit_location", "match_state": "matched",
+     "assessment": "Đang ở TP.HCM.",
+     "evidence": [{"quote": "Địa điểm: Ho Chi Minh City, Vietnam", "location_hint": "Header", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"}
+  ],
+  "mandatory_findings": [
+    {"rule_id": "mr_s4hana", "status": "met", "evidence_ref": "Kinh nghiệm, vị trí 1", "note": "1 dự án nâng cấp S/4HANA."},
+    {"rule_id": "mr_english", "status": "unknown", "evidence_ref": "Kỹ năng khác", "note": "Có dùng tiếng Anh nhưng không có cấp độ/chứng chỉ."}
+  ],
+  "strengths": [
+    {"text": "Kinh nghiệm SAP PM thực tế tại nhà máy sản xuất, có làm preventive maintenance và maintenance plan.", "evidence_ref": "Kinh nghiệm, vị trí 1", "provenance": "cv_explicit"},
+    {"text": "Có kinh nghiệm S/4HANA.", "evidence_ref": "Kinh nghiệm, vị trí 1", "provenance": "cv_explicit"}
+  ],
+  "weaknesses": [
+    {"text": "Không thấy kinh nghiệm full-cycle implementation hay data migration trong CV.", "evidence_ref": "Kinh nghiệm", "provenance": "cv_explicit"}
+  ],
+  "missing_requirements": [
+    {"requirement": "Chứng chỉ SAP", "note": "Không nêu trong CV", "provenance": "missing"},
+    {"requirement": "Cấp độ tiếng Anh B2", "note": "Không nêu cấp độ", "provenance": "missing"}
+  ],
+  "why_not_items": [
+    {"text": "Cấp độ tiếng Anh không được nêu trong CV, cần kiểm tra trực tiếp trong vòng phỏng vấn.", "type": "validation_needed", "evidence_ref": null},
+    {"text": "Dự án S/4HANA là dự án nâng cấp, không phải full-cycle: cần xác nhận ứng viên đã tham gia những giai đoạn nào (blueprint, build, go-live).", "type": "validation_needed", "evidence_ref": "Kinh nghiệm, vị trí 1"},
+    {"text": "Chưa có kinh nghiệm full-cycle implementation, trong khi JD ưu tiên ít nhất 2 dự án.", "type": "confirmed_concern", "evidence_ref": "Kinh nghiệm"}
+  ],
+  "recommendation": "review",
+  "recommendation_rationale": "Đạt các yêu cầu bắt buộc về năm kinh nghiệm và S/4HANA, nhưng thiếu kinh nghiệm full-cycle và chưa xác nhận được cấp độ tiếng Anh.",
+  "model_confidence": "medium"
+}

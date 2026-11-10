@@ -1,0 +1,28 @@
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials*.json
+
+# Real candidate data — never commit (synthetic pilot data lives in 07-Pilot-Test-Run)
+real-data/
+real-cvs/
+
+# Office / OS temp files
+~$*
+.~lock.*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors
+.vscode/
+.idea/

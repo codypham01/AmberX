@@ -1,0 +1,49 @@
+{
+  "candidate_id": "CAND-004",
+  "criterion_assessments": [
+    {"criterion_id": "crit_experience", "match_state": "matched",
+     "assessment": "CV tự khai 8 năm SAP EAM, nhưng không có mốc thời gian để đối chiếu.",
+     "evidence": [{"quote": "8 nam kinh nghiem SAP EAM. Da lam S/4HANA.", "location_hint": "TOM TAT", "provenance": "cv_explicit", "confidence": "low"}],
+     "provenance": "cv_explicit", "confidence": "low"},
+    {"criterion_id": "crit_technical", "match_state": "matched",
+     "assessment": "Có SAP EAM và S/4HANA, đã dẫn dắt go-live.",
+     "evidence": [{"quote": "Led S/4HANA EAM go-live for 2 plants", "location_hint": "KINH NGHIEM", "provenance": "cv_explicit", "confidence": "medium"}],
+     "provenance": "cv_explicit", "confidence": "medium"},
+    {"criterion_id": "crit_industry", "match_state": "unknown",
+     "assessment": "CV không nêu ngành của khách hàng hay dự án.",
+     "evidence": [], "provenance": "missing", "confidence": "high"},
+    {"criterion_id": "crit_certification", "match_state": "unknown",
+     "assessment": "Không có mục chứng chỉ.",
+     "evidence": [], "provenance": "missing", "confidence": "high"},
+    {"criterion_id": "crit_education", "match_state": "unknown",
+     "assessment": "Không có mục học vấn.",
+     "evidence": [], "provenance": "missing", "confidence": "high"},
+    {"criterion_id": "crit_language", "match_state": "unknown",
+     "assessment": "Không có thông tin ngoại ngữ.",
+     "evidence": [], "provenance": "missing", "confidence": "high"},
+    {"criterion_id": "crit_location", "match_state": "unknown",
+     "assessment": "Không có địa điểm.",
+     "evidence": [], "provenance": "missing", "confidence": "high"}
+  ],
+  "mandatory_findings": [
+    {"rule_id": "mr_s4hana", "status": "met", "evidence_ref": "TOM TAT", "note": "Chỉ có một câu tự khai \"Da lam S/4HANA\", không có dự án cụ thể."},
+    {"rule_id": "mr_english", "status": "unknown", "evidence_ref": null, "note": "Không có thông tin."}
+  ],
+  "strengths": [
+    {"text": "Tự khai 8 năm kinh nghiệm SAP EAM.", "evidence_ref": "TOM TAT", "provenance": "cv_explicit"}
+  ],
+  "weaknesses": [],
+  "missing_requirements": [
+    {"requirement": "Mốc thời gian làm việc", "note": "Ngày tháng bị thiếu hoặc OCR không đọc được", "provenance": "missing"},
+    {"requirement": "Tiếng Anh B2", "note": "Không nêu", "provenance": "missing"},
+    {"requirement": "Học vấn, chứng chỉ, địa điểm", "note": "Không nêu", "provenance": "missing"}
+  ],
+  "why_not_items": [
+    {"text": "Số năm kinh nghiệm chỉ là tự khai, không có mốc thời gian: cần xin CV bản gốc hoặc CV đầy đủ hơn trước khi đánh giá.", "type": "validation_needed", "evidence_ref": "KINH NGHIEM"},
+    {"text": "Kinh nghiệm S/4HANA chỉ có một câu, không có dự án cụ thể: cần hỏi rõ dự án, vai trò và thời gian.", "type": "validation_needed", "evidence_ref": "TOM TAT"},
+    {"text": "Cấp độ tiếng Anh, học vấn và địa điểm đều không có trong CV, cần xác nhận với ứng viên.", "type": "validation_needed", "evidence_ref": null}
+  ],
+  "recommendation": "review",
+  "recommendation_rationale": "Thông tin quá ít để đánh giá; điểm hiện tại chủ yếu dựa trên lời tự khai và giá trị trung tính cho các mục còn thiếu.",
+  "model_confidence": "low"
+}

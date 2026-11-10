@@ -1,0 +1,11 @@
+{
+  "candidate_id": "CAND-004",
+  "pii_categories_detected": [
+    "email",
+    "full_name",
+    "phone"
+  ],
+  "pii_removed": 3,
+  "pii_remaining": [],
+  "ai_processing": "approved"
+}

@@ -1,0 +1,16 @@
+{
+  "candidate_id": "CAND-001",
+  "pii_categories_detected": [
+    "date_of_birth",
+    "email",
+    "exact_address",
+    "full_name",
+    "marital_status",
+    "phone",
+    "photo",
+    "social_url"
+  ],
+  "pii_removed": 8,
+  "pii_remaining": [],
+  "ai_processing": "approved"
+}

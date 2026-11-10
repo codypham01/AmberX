@@ -1,0 +1,38 @@
+{
+  "_note": "GIA LAP output cua Document Parser (truong xac dinh, khong qua AI). Ngay tinh: 11/2026.",
+  "CAND-001": {
+    "sap_years": 8.8, "eam_years": 7.7, "years_source": "dates",
+    "education_level": "bachelor", "education_field": "engineering",
+    "location": { "city": "Ho Chi Minh City", "country": "Vietnam" },
+    "skills_normalized": ["SAP EAM/PM", "SAP S/4HANA", "Full-cycle implementation", "Data migration"],
+    "parse_confidence": 0.95
+  },
+  "CAND-002": {
+    "sap_years": 6.4, "eam_years": 4.4, "years_source": "dates",
+    "education_level": "bachelor", "education_field": "information systems",
+    "location": { "city": "Ho Chi Minh City", "country": "Vietnam" },
+    "skills_normalized": ["SAP EAM/PM", "SAP S/4HANA"],
+    "parse_confidence": 0.92
+  },
+  "CAND-003": {
+    "sap_years": 4.9, "eam_years": 4.9, "years_source": "dates",
+    "education_level": "bachelor", "education_field": "engineering",
+    "location": { "city": "Ha Noi", "country": "Vietnam" },
+    "skills_normalized": ["SAP EAM/PM", "Full-cycle implementation"],
+    "parse_confidence": 0.93
+  },
+  "CAND-004": {
+    "sap_years": 8, "eam_years": 8, "years_source": "summary_statement_only",
+    "education_level": null, "education_field": null,
+    "location": null,
+    "skills_normalized": ["SAP EAM/PM", "SAP S/4HANA"],
+    "parse_confidence": 0.55
+  },
+  "CAND-005": {
+    "sap_years": 4.4, "eam_years": 3.8, "years_source": "dates",
+    "education_level": "bachelor", "education_field": "engineering",
+    "location": { "city": "Da Nang", "country": "Vietnam" },
+    "skills_normalized": ["SAP EAM/PM", "SAP S/4HANA", "Full-cycle implementation"],
+    "parse_confidence": 0.95
+  }
+}

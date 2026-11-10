@@ -1,0 +1,54 @@
+{
+  "candidate_id": "CAND-001",
+  "criterion_assessments": [
+    {"criterion_id": "crit_experience", "match_state": "matched",
+     "assessment": "9 năm SAP, 7 năm SAP PM/EAM; vượt cả hai ngưỡng 5 năm SAP và 3 năm EAM.",
+     "evidence": [{"quote": "SAP EAM consultant with 9 years of SAP experience, including 7 years in SAP PM/EAM", "location_hint": "Professional Summary", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_technical", "match_state": "matched",
+     "assessment": "Đủ cả 4 kỹ năng: EAM/PM, S/4HANA, full-cycle, data migration.",
+     "evidence": [
+       {"quote": "Led SAP S/4HANA Asset Management rollout for a hydropower and distribution utility, 2021-2023.", "location_hint": "Work Experience, vị trí 1", "provenance": "cv_explicit", "confidence": "high"},
+       {"quote": "owned data migration of 40,000 equipment records", "location_hint": "Work Experience, vị trí 1", "provenance": "cv_explicit", "confidence": "high"},
+       {"quote": "Led 3 full-cycle implementations, 2 of them on SAP S/4HANA", "location_hint": "Professional Summary", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_industry", "match_state": "matched",
+     "assessment": "Có cả utilities (thuỷ điện, phân phối điện) và manufacturing (xi măng, thép).",
+     "evidence": [{"quote": "Second S/4HANA EAM project for a cement manufacturing plant, 2023-2025.", "location_hint": "Work Experience, vị trí 1", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_certification", "match_state": "matched",
+     "assessment": "Có đúng chứng chỉ S/4HANA Asset Management.",
+     "evidence": [{"quote": "SAP Certified Application Associate - SAP S/4HANA Asset Management (2022)", "location_hint": "Certifications", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_education", "match_state": "matched",
+     "assessment": "Cử nhân kỹ thuật cơ khí.",
+     "evidence": [{"quote": "Bachelor of Mechanical Engineering", "location_hint": "Education", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_language", "match_state": "matched",
+     "assessment": "IELTS 7.0, tương đương C1, vượt B2.",
+     "evidence": [{"quote": "English: IELTS 7.0", "location_hint": "Languages", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"},
+    {"criterion_id": "crit_location", "match_state": "matched",
+     "assessment": "Đang ở TP.HCM.",
+     "evidence": [{"quote": "Địa điểm: Ho Chi Minh City, Vietnam", "location_hint": "Header", "provenance": "cv_explicit", "confidence": "high"}],
+     "provenance": "cv_explicit", "confidence": "high"}
+  ],
+  "mandatory_findings": [
+    {"rule_id": "mr_s4hana", "status": "met", "evidence_ref": "Work Experience, vị trí 1", "note": "2 dự án S/4HANA EAM."},
+    {"rule_id": "mr_english", "status": "met", "evidence_ref": "Languages", "note": "IELTS 7.0."}
+  ],
+  "strengths": [
+    {"text": "Đã dẫn dắt triển khai S/4HANA Asset Management cho một công ty utility, đúng bối cảnh dự án của JD.", "evidence_ref": "Work Experience, vị trí 1", "provenance": "cv_explicit"},
+    {"text": "Có kinh nghiệm data migration quy mô lớn (40.000 equipment records).", "evidence_ref": "Work Experience, vị trí 1", "provenance": "cv_explicit"},
+    {"text": "Có chứng chỉ S/4HANA Asset Management.", "evidence_ref": "Certifications", "provenance": "cv_explicit"}
+  ],
+  "weaknesses": [],
+  "missing_requirements": [],
+  "why_not_items": [
+    {"text": "Vai trò \"Led\" chưa nêu quy mô đội ngũ: cần hỏi lại cụ thể ứng viên quản lý bao nhiêu người.", "type": "validation_needed", "evidence_ref": "Work Experience, vị trí 1"},
+    {"text": "Thời gian báo nghỉ (notice period) và mức lương mong muốn không có trong CV, cần xác nhận với ứng viên.", "type": "validation_needed", "evidence_ref": null}
+  ],
+  "recommendation": "proceed",
+  "recommendation_rationale": "Đạt toàn bộ yêu cầu bắt buộc, mọi tiêu chí đều có bằng chứng trực tiếp trong CV.",
+  "model_confidence": "high"
+}

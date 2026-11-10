@@ -1,0 +1,184 @@
+{
+  "candidate_id": "CAND-002",
+  "requisition_id": "REQ-2026-001",
+  "criteria_version": 1,
+  "engine_version": "pilot-0.1",
+  "base_score": 79.0,
+  "overall_score": 79.0,
+  "band": "good",
+  "mandatory_status": "warning",
+  "mandatory_findings": [
+    {
+      "rule_id": "mr_sap_5y",
+      "description": "Tối thiểu 5 năm kinh nghiệm SAP",
+      "status": "met",
+      "outcome": "passed",
+      "failure_action": "score_penalty",
+      "note": "sap_years = 6.4 (yêu cầu >= 5)"
+    },
+    {
+      "rule_id": "mr_s4hana",
+      "description": "Có kinh nghiệm SAP S/4HANA",
+      "status": "met",
+      "outcome": "passed",
+      "failure_action": "hard_reject",
+      "note": "1 dự án nâng cấp S/4HANA."
+    },
+    {
+      "rule_id": "mr_english",
+      "description": "Tiếng Anh B2 trở lên",
+      "status": "unknown",
+      "outcome": "warning",
+      "failure_action": "warning_only",
+      "note": "Có dùng tiếng Anh nhưng không có cấp độ/chứng chỉ."
+    }
+  ],
+  "confidence_score": 89,
+  "confidence_level": "high",
+  "confidence_components": {
+    "field_completeness": 0.857,
+    "parse_quality": 0.92,
+    "evidence_directness": 0.833,
+    "source_consistency": 1.0
+  },
+  "confidence_reasons": [],
+  "evidence_coverage_pct": 83.3,
+  "breakdown": [
+    {
+      "criterion_id": "crit_experience",
+      "name": "Kinh nghiệm liên quan",
+      "weight_pct": 30,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 30.0,
+      "assessment": "6 năm SAP, 4 năm SAP PM; đạt cả hai ngưỡng.",
+      "evidence": [
+        {
+          "quote": "6 năm kinh nghiệm SAP, trong đó 2 năm SAP MM và 4 năm SAP PM",
+          "location_hint": "Tóm tắt",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "criterion_id": "crit_technical",
+      "name": "Kỹ năng kỹ thuật",
+      "weight_pct": 30,
+      "match_state": "partially_matched",
+      "provenance": "cv_explicit",
+      "raw_score": 60.0,
+      "weighted_contribution": 18.0,
+      "assessment": "Có SAP PM và S/4HANA (dự án nâng cấp); không thấy full-cycle implementation hay data migration.",
+      "evidence": [
+        {
+          "quote": "Tham gia dự án nâng cấp SAP S/4HANA cho mảng bảo trì nhà máy, phụ trách preventive maintenance và maintenance plan.",
+          "location_hint": "Kinh nghiệm, vị trí 1",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": [
+        "partial = 40 + 40×ratio (2/4 kỹ năng yêu cầu)"
+      ]
+    },
+    {
+      "criterion_id": "crit_industry",
+      "name": "Kinh nghiệm ngành",
+      "weight_pct": 15,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 15.0,
+      "assessment": "Bảo trì cho nhà máy sản xuất đồ uống, thuộc nhóm manufacturing.",
+      "evidence": [
+        {
+          "quote": "Hỗ trợ người dùng tại 3 nhà máy sản xuất đồ uống.",
+          "location_hint": "Kinh nghiệm, vị trí 1",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "criterion_id": "crit_certification",
+      "name": "Chứng chỉ",
+      "weight_pct": 10,
+      "match_state": "unknown",
+      "provenance": "missing",
+      "raw_score": 50.0,
+      "weighted_contribution": 5.0,
+      "assessment": "CV không có mục chứng chỉ.",
+      "evidence": [],
+      "notes": [
+        "unknown → neutral_partial = 50"
+      ]
+    },
+    {
+      "criterion_id": "crit_education",
+      "name": "Học vấn",
+      "weight_pct": 5,
+      "match_state": "partially_matched",
+      "provenance": "cv_explicit",
+      "raw_score": 60.0,
+      "weighted_contribution": 3.0,
+      "assessment": "Có bằng cử nhân nhưng ngành Hệ thống Thông tin Quản lý, không thuộc khối kỹ thuật.",
+      "evidence": [
+        {
+          "quote": "Cử nhân Hệ thống Thông tin Quản lý",
+          "location_hint": "Học vấn",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": [
+        "partial = 40 + 40×ratio (mức partial mặc định)"
+      ]
+    },
+    {
+      "criterion_id": "crit_language",
+      "name": "Ngoại ngữ",
+      "weight_pct": 5,
+      "match_state": "partially_matched",
+      "provenance": "ai_inferred",
+      "raw_score": 60.0,
+      "weighted_contribution": 3.0,
+      "assessment": "Suy ra từ việc làm việc bằng tiếng Anh hằng ngày; CV không ghi cấp độ.",
+      "evidence": [
+        {
+          "quote": "Viết tài liệu và làm việc với đối tác nước ngoài bằng tiếng Anh hằng ngày.",
+          "location_hint": "Kỹ năng khác",
+          "provenance": "ai_inferred",
+          "confidence": "medium"
+        }
+      ],
+      "notes": [
+        "partial = 40 + 40×ratio (mức partial mặc định)"
+      ]
+    },
+    {
+      "criterion_id": "crit_location",
+      "name": "Địa điểm",
+      "weight_pct": 5,
+      "match_state": "matched",
+      "provenance": "cv_explicit",
+      "raw_score": 100.0,
+      "weighted_contribution": 5.0,
+      "assessment": "Đang ở TP.HCM.",
+      "evidence": [
+        {
+          "quote": "Địa điểm: Ho Chi Minh City, Vietnam",
+          "location_hint": "Header",
+          "provenance": "cv_explicit",
+          "confidence": "high"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "is_stale": false,
+  "override": null
+}

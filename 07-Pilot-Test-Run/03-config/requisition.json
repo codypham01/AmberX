@@ -1,0 +1,112 @@
+{
+  "_note": "DU LIEU GIA LAP - cau hinh cham diem cho lan chay thu",
+  "requisition_id": "REQ-2026-001",
+  "job_title": "Senior SAP EAM Consultant",
+  "criteria_version": 1,
+  "engine_version": "pilot-0.1",
+  "scoring_template": "SAP Consultant - Standard (v1)",
+  "band_thresholds": { "excellent": 90, "strong": 80, "good": 70, "moderate": 60 },
+  "evidence_inference_cap": 70,
+  "hard_reject_ceiling": 59,
+  "criteria": [
+    {
+      "criterion_id": "crit_experience",
+      "name": "Kinh nghiệm liên quan",
+      "metric_type": "experience",
+      "classification": "mandatory",
+      "weight_pct": 30,
+      "expected_value": { "min_sap_years": 5, "min_eam_years": 3 },
+      "evidence_required": true,
+      "unknown_score_policy": "neutral_partial"
+    },
+    {
+      "criterion_id": "crit_technical",
+      "name": "Kỹ năng kỹ thuật",
+      "metric_type": "technical_skills",
+      "classification": "mandatory",
+      "weight_pct": 30,
+      "expected_value": { "skills": ["SAP EAM/PM", "SAP S/4HANA", "Full-cycle implementation", "Data migration"] },
+      "evidence_required": true,
+      "unknown_score_policy": "neutral_partial"
+    },
+    {
+      "criterion_id": "crit_industry",
+      "name": "Kinh nghiệm ngành",
+      "metric_type": "industry",
+      "classification": "preferred",
+      "weight_pct": 15,
+      "expected_value": { "industries": ["Energy/Utilities", "Manufacturing"] },
+      "evidence_required": false,
+      "unknown_score_policy": "neutral_partial"
+    },
+    {
+      "criterion_id": "crit_certification",
+      "name": "Chứng chỉ",
+      "metric_type": "certification",
+      "classification": "preferred",
+      "weight_pct": 10,
+      "expected_value": { "certifications": ["SAP Certified - S/4HANA Asset Management"] },
+      "evidence_required": true,
+      "unknown_score_policy": "neutral_partial"
+    },
+    {
+      "criterion_id": "crit_education",
+      "name": "Học vấn",
+      "metric_type": "education",
+      "classification": "preferred",
+      "weight_pct": 5,
+      "expected_value": { "min_level": "bachelor", "field": "engineering" },
+      "evidence_required": false,
+      "unknown_score_policy": "neutral_partial"
+    },
+    {
+      "criterion_id": "crit_language",
+      "name": "Ngoại ngữ",
+      "metric_type": "language",
+      "classification": "mandatory",
+      "weight_pct": 5,
+      "expected_value": { "language": "English", "min_level": "B2" },
+      "evidence_required": false,
+      "unknown_score_policy": "neutral_partial"
+    },
+    {
+      "criterion_id": "crit_location",
+      "name": "Địa điểm",
+      "metric_type": "location",
+      "classification": "preferred",
+      "weight_pct": 5,
+      "expected_value": { "city": "Ho Chi Minh City", "country": "Vietnam" },
+      "evidence_required": false,
+      "unknown_score_policy": "neutral_partial"
+    }
+  ],
+  "mandatory_rules": [
+    {
+      "mandatory_rule_id": "mr_sap_5y",
+      "description": "Tối thiểu 5 năm kinh nghiệm SAP",
+      "linked_criterion_id": "crit_experience",
+      "condition": { "field": "sap_years", "op": ">=", "value": 5 },
+      "failure_action": "score_penalty",
+      "penalty_pct": 15,
+      "unknown_treatment": "treat_as_warning"
+    },
+    {
+      "mandatory_rule_id": "mr_s4hana",
+      "description": "Có kinh nghiệm SAP S/4HANA",
+      "linked_criterion_id": "crit_technical",
+      "condition": { "source": "ai_finding" },
+      "failure_action": "hard_reject",
+      "penalty_pct": null,
+      "unknown_treatment": "treat_as_warning"
+    },
+    {
+      "mandatory_rule_id": "mr_english",
+      "description": "Tiếng Anh B2 trở lên",
+      "linked_criterion_id": "crit_language",
+      "condition": { "source": "ai_finding" },
+      "failure_action": "warning_only",
+      "penalty_pct": null,
+      "unknown_treatment": "treat_as_warning"
+    }
+  ]
+}
